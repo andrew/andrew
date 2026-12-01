@@ -17,6 +17,7 @@ I write about package managers, dependency resolution, and software supply chain
 ### Latest Blog Posts
 
 <!-- BLOG-POSTS:START -->
+- [The Contributor Pledge](https://nesbitt.io/2026/11/30/the-contributor-pledge.html)
 - [This Week in Package Management: 28 November 2026](https://nesbitt.io/2026/11/28/this-week-in-package-management.html)
 - [This Week in Source Control: 25 November 2026](https://nesbitt.io/2026/11/25/this-week-in-source-control.html)
 - [This Week in Package Management: 21 November 2026](https://nesbitt.io/2026/11/21/this-week-in-package-management.html)
@@ -26,7 +27,6 @@ I write about package managers, dependency resolution, and software supply chain
 - [Introducing Ninety](https://nesbitt.io/2026/11/09/introducing-ninety.html)
 - [This Week in Package Management: 7 November 2026](https://nesbitt.io/2026/11/07/this-week-in-package-management.html)
 - [Weekend at Bernie’s II](https://nesbitt.io/2026/11/06/weekend-at-bernies-ii.html)
-- [This Week in Source Control: 4 November 2026](https://nesbitt.io/2026/11/04/this-week-in-source-control.html)
 <!-- BLOG-POSTS:END -->
 
 ### Latest Repos
