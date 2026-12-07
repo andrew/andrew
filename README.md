@@ -32,6 +32,8 @@ I write about package managers, dependency resolution, and software supply chain
 ### Latest Repos
 
 <!-- REPOS:START -->
+- [renovate-index-cache-repros](https://github.com/andrew/renovate-index-cache-repros) - Reproduce repeated Helm and RPM index downloads in Renovate
+- [renovate-rubygems-range-repro](https://github.com/andrew/renovate-rubygems-range-repro) - Reproduce a full RubyGems index download after a failed Renovate delta refresh
 - [nyu-lecture](https://github.com/andrew/nyu-lecture) - Ten Years of Mapping Open Source: Lessons for Supply Chain Security. NYU lecture slides.
 - [clone](https://github.com/andrew/clone) - Clone git repositories into ~/code/<owner>/<repo>, skipping ones you already have
 - [swh-git](https://github.com/andrew/swh-git) - Clone archived repositories from Software Heritage using ordinary Git.
@@ -40,6 +42,4 @@ I write about package managers, dependency resolution, and software supply chain
 - [embedded-rust-packages](https://github.com/andrew/embedded-rust-packages) - Find critical open-source packages that ship Rust code inside a non-Rust ecosystem
 - [package-manager-library-reuse](https://github.com/andrew/package-manager-library-reuse) - Survey of which libraries package managers themselves depend on, vendor, or link against
 - [homebrew-actions](https://github.com/andrew/homebrew-actions) - Install GitHub Actions from a Homebrew tap
-- [critical-ai-scan](https://github.com/andrew/critical-ai-scan) - Survey of explicitly disclosed AI involvement in the git history of critical open source repositories, using the CHAOSS disclosure detectors
-- [package-name-prefixes](https://github.com/andrew/package-name-prefixes) - Prefix analysis of package names across PyPI, npm, crates.io, rubygems, hex, hackage and NuGet
 <!-- REPOS:END -->
