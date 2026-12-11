@@ -32,6 +32,7 @@ I write about package managers, dependency resolution, and software supply chain
 ### Latest Repos
 
 <!-- REPOS:START -->
+- [nebraska](https://github.com/andrew/nebraska) - Critical open source packages whose maintainers kept shipping security fixes and releases through 2026, selected from ecosyste.ms data
 - [renovate-index-cache-repros](https://github.com/andrew/renovate-index-cache-repros) - Reproduce repeated Helm and RPM index downloads in Renovate
 - [renovate-rubygems-range-repro](https://github.com/andrew/renovate-rubygems-range-repro) - Reproduce a full RubyGems index download after a failed Renovate delta refresh
 - [nyu-lecture](https://github.com/andrew/nyu-lecture) - Ten Years of Mapping Open Source: Lessons for Supply Chain Security. NYU lecture slides.
@@ -41,5 +42,4 @@ I write about package managers, dependency resolution, and software supply chain
 - [swh-critical](https://github.com/andrew/swh-critical) - Software Heritage coverage checks for critical package repositories
 - [embedded-rust-packages](https://github.com/andrew/embedded-rust-packages) - Find critical open-source packages that ship Rust code inside a non-Rust ecosystem
 - [package-manager-library-reuse](https://github.com/andrew/package-manager-library-reuse) - Survey of which libraries package managers themselves depend on, vendor, or link against
-- [homebrew-actions](https://github.com/andrew/homebrew-actions) - Install GitHub Actions from a Homebrew tap
 <!-- REPOS:END -->
