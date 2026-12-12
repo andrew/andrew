@@ -17,6 +17,7 @@ I write about package managers, dependency resolution, and software supply chain
 ### Latest Blog Posts
 
 <!-- BLOG-POSTS:START -->
+- [Package Management Devroom at FOSDEM 2027: Schedule Announced](https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html)
 - [This Week in Source Control: 9 December 2026](https://nesbitt.io/2026/12/09/this-week-in-source-control.html)
 - [In Defence of Lockfiles](https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html)
 - [This Week in Package Management: 5 December 2026](https://nesbitt.io/2026/12/05/this-week-in-package-management.html)
@@ -26,7 +27,6 @@ I write about package managers, dependency resolution, and software supply chain
 - [This Week in Package Management: 28 November 2026](https://nesbitt.io/2026/11/28/this-week-in-package-management.html)
 - [This Week in Source Control: 25 November 2026](https://nesbitt.io/2026/11/25/this-week-in-source-control.html)
 - [This Week in Package Management: 21 November 2026](https://nesbitt.io/2026/11/21/this-week-in-package-management.html)
-- [This Week in Source Control: 18 November 2026](https://nesbitt.io/2026/11/18/this-week-in-source-control.html)
 <!-- BLOG-POSTS:END -->
 
 ### Latest Repos
